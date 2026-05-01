@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wumpus Flask</title>
+<style>
+body { background:#0f172a; color:white; text-align:center; font-family:Arial;}
+.grid { display:grid; grid-template-columns:repeat(4,70px); gap:6px; justify-content:center; margin-top:20px;}
+.cell { width:70px; height:70px; background:#1e293b; display:flex; align-items:center; justify-content:center; border-radius:10px;}
+.agent { background:#38bdf8; }
+.safe { background:#065f46; }
+.danger { background:#b91c1c; }
+button { margin:5px; padding:10px; }
+</style>
+</head>
+
+<body>
+
+<h1>🧠 Wumpus Agent (Python Flask)</h1>
+
+<button onclick="step()">Step</button>
+<button onclick="autoRun()">Auto</button>
+
+<div class="grid" id="grid"></div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
